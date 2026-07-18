@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uptime Monitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Uptime Monitor</h1>
+            <p class="subtitle">Real-time status monitoring dashboard</p>
+        </header>
+
+        <section class="card add-url-section">
+            <h2>Add URL to Monitor</h2>
+            <form id="add-url-form">
+                <div class="input-group">
+                    <input type="url" id="url-input" placeholder="https://example.com" required>
+                    <button type="submit" id="add-btn">Add URL</button>
+                </div>
+                <div id="form-error" class="error-message hidden"></div>
+            </form>
+        </section>
+
+        <section class="card status-section">
+            <div class="section-header">
+                <h2>Monitored URLs</h2>
+                <div class="status-bar">
+                    <span id="last-updated">Updating...</span>
+                    <span class="auto-refresh-indicator">Auto-refreshes every 10s</span>
+                </div>
+            </div>
+            <div id="global-error" class="error-banner hidden">Unable to reach server. Displaying cached data.</div>
+            
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>URL</th>
+                            <th>Status</th>
+                            <th>Response Time</th>
+                            <th>Last Checked</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="url-table-body">
+                        <tr>
+                            <td colspan="5" class="text-center loading-text">Loading endpoints...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
