@@ -64,6 +64,7 @@ Content requirements:
 FILE 2: docs/Architecture.md
 Content requirements:
 - ASCII system diagram showing a SINGLE container:
+  ```text
   ┌─────────────────────────────────────┐
   │         Docker Compose              │
   │                                     │
